@@ -19,7 +19,8 @@
 
 Или через терминал:
 
-git clone https://github.com/abdulaegiev9/sneaker-store.git
+git clone https://github.com/abdulaegiev9/shop.git
+
 cd sneaker-store
 
 ## 🛠️ Технологии
